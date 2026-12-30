@@ -1,0 +1,21 @@
+# Scout and write
+
+The aim is something a stranger wants to use, send, remember or discuss. Treat prior posts as format and performance evidence. Do not infer Aki’s business from them or bias choices toward his own work. If he supplies the topic, investigate that topic directly. If he asks for signals only, deliver signals only.
+
+## Find evidence first
+
+1. Review the last seven available briefs, experiments and results. For broad discovery, look for ten candidates across at least three source types. Check X and founder posts, GitHub Trending and release histories, official product pages and launch demos, interviews and news, creator posts on Instagram, TikTok and YouTube, and discussions where people describe a real problem. Verify recency and availability. Use primary sources for the claim and a separate demand signal. Identify one contrary example. Search more if the shortlist is weak.
+2. With an authorized Treg connection, check the live catalog and price. Examples to verify are treg.instagram.user.reels and treg.tiktok.search.videos. Prefer free capacity. Paid research needs applicable permission and a cost cap in this environment. Track total cost, reuse retry identifiers and avoid paid generation or billing changes. If unavailable, use accessible sources. Never imply a connector ran or a video was viewed when only a snippet was available.
+3. Sample actual moving references where accessible. Log 0, 1, 3 and 6 seconds, first proof, new information per cut, audio transition, turn, payoff, cover, first caption line and offer. Compare a breakout with ordinary posts on the same page and one weaker Aki cut. Check dates, pinned posts, missing metrics, sponsorships and duplicate uploads. Count a cross-posted story once. Separate public comments from private conversions. Do not infer saves from a bookmark icon.
+4. Test the exact demo with an authorized input. Capture the output at phone size. If promising a reusable file, test the packaged version on a second materially different input and inspect its output. Verify all named resources and conditions including price, account type, region, setting, version and exceptions. A release needs a verified date. A resurfaced clip needs its actual context. Mark an unbuilt demo as pending and avoid asking for a take based on a hypothetical result.
+
+## Select and package
+
+For each contender name the viewer, what changes, the decision or emotion, who they'd send it to and why. Remove the famous name mentally. If all that remains is a curiosity, find better stakes. Pair the proposed first sentence with the exact real first shot before ranking. In tutorials get the product and benefit into that sentence. Start cinematic research with the answer the viewer needs to hear.
+
+Score out of 10 for editorial comparison. Consequence 0–4, truthful evidence and limitations 0–2, reason to send/save/debate 0–2, demonstrated current demand 0–1, visible proof by six seconds 0–1. Require at least 3 on consequence for an unsolicited pick. Reject unsupported claims regardless of score. These scores have no conversion to predicted views. If evidence is limited, label provisional choices honestly.
+
+- Brief.md gives three ranked angles, exact opening line plus shot, reason to care, supporting evidence, strongest objection and reason each wins or loses. Name the winner, risk, visual plan for the first six seconds, proposed asset, cover payoff and metric that would justify repeating. Give one sentence on what the last experiment changed.
+- Sources.md holds direct URLs, dates of event and observation, observed vs unavailable counts, rights, source timecodes, demo settings, contrary evidence and limitations. Keep public copy separate.
+- Record.txt contains only the winner's words. Follow [Voice and formats](voice.md). For a requested daily pair use a practical expert workflow and a distinct visual demo for the same viewer. Give each a separate spoken file. Two per day is an experiment, never a quota.
+- A scheduled run after 8 a.m. America/New_York belongs in Record/YYYY-MM-DD/Morning. Check all three nonempty files. Write Record.txt and Sources.md first, then Brief.md as the completion marker. A manual brief never satisfies the scheduled run. Manual requests get their own named folder and never suppress a morning. Do not start or duplicate a timer from a skill.
